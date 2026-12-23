@@ -1,0 +1,17 @@
+/* Santa Maria - lapis blue of the marina arch, sand and gold */
+:root{--scheme:light;--bg:#f8f3e9;--bg2:#efe6d5;--card:#fffdf8;--line:rgba(20,38,84,.12);--line2:rgba(20,38,84,.24);--tx:#142654;--tx2:#33456f;--mut:#6d7590;--acc:#a87616;--acc2:#a87616;--accTx:#fff;--btn:#16357f;--in:#fff;--glow:rgba(168,118,22,.1);--disp:'Marcellus',serif;--dispAr:'Amiri',serif;--dispW:400;--r:6px;--rb:4px;--bqShade:linear-gradient(0deg,rgba(12,24,60,.66),rgba(12,24,60,.45))}
+.hg{font-family:'Noto Sans Egyptian Hieroglyphs',sans-serif}
+em{color:var(--acc2)}.hero em{color:#ffd98a}
+.hero.h-frame .hero-media{border-radius:6px!important}
+.hero.cine .hero-media:after{background:linear-gradient(0deg,rgba(10,20,52,.86),rgba(10,20,52,.05) 65%)!important}
+.hero.cine .kick,.hero.cine .stats b{color:#ffd98a}
+.marquee{background:#16357f;border:0}.mq div{color:#fff;font-family:var(--disp);font-size:18px;text-transform:none;letter-spacing:.04em}.mq i{color:#ffd98a}
+.rv{border-top:3px solid var(--acc)}
+.foot{background:#142654;color:#fff}.foot .brand small,.foot .call,.foot .soc{color:#ffd98a}.demo{color:#aab4d4}
+.sm-g{grid-template-columns:1fr 1.15fr}
+.sm-paper{background:#fffef9 radial-gradient(rgba(20,38,84,.13) 1px,transparent 1.2px) 0 0/22px 22px;border:1px solid var(--line2);border-radius:6px;padding:26px;display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center;min-height:560px}
+.sm-paper svg{height:clamp(420px,56vh,600px);width:100%}
+.sm-paper ul{list-style:none;display:grid;gap:8px}.sm-paper li{display:flex;gap:10px;align-items:center}.sm-paper li b{font-size:25px;font-weight:400;width:36px;text-align:center}.sm-paper li span{color:var(--mut);font-size:14px;text-transform:uppercase}
+.sm-n{grid-column:1/-1;font-size:13px;color:var(--mut)}
+.sm-m{grid-template-columns:1fr 1fr!important}.sm-m button{aspect-ratio:16/9}
+@media (max-width:1000px){.sm-g{grid-template-columns:1fr}.sm-paper{min-height:0}.sm-paper svg{height:400px}}
